@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Youth Perspectives on Gender Equality</title>
+<meta name="description" content="An independent, student-led survey exploring how young people in Morocco experience, perceive and navigate gender equality in everyday life.">
+<meta name="theme-color" content="#0b0a0e">
+<meta property="og:title" content="Youth Perspectives on Gender Equality">
+<meta property="og:description" content="An independent, multilingual youth survey on gender equality in Morocco: findings, data explorer and anonymous voices.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a class="nav__brand" href="#home" aria-label="Back to top">
+      <span class="nav__mark" aria-hidden="true"></span>
+      <span>Youth Perspectives<span class="nav__brand-sub"> on Gender Equality</span></span>
+    </a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="navlinks">
+      <span class="sr-only">Menu</span><span class="nav__burger" aria-hidden="true"></span>
+    </button>
+    <nav id="navlinks" class="nav__links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#participants">Participants</a>
+      <a href="#findings">Findings</a>
+      <a href="#equality">Equality</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#safety">Safety</a>
+      <a href="#roles">Gender roles</a>
+      <a href="#consent">Consent</a>
+      <a href="#explore">Explore data</a>
+      <a href="#voices">Voices</a>
+      <a href="#method">Methodology</a>
+    </nav>
+  </div>
+  <div class="nav__progress" aria-hidden="true"><span></span></div>
+</header>
+
+<main id="main">
+
+<!-- ============================ HOME ============================ -->
+<section class="hero" id="home">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow">An independent youth survey · Morocco · 2026</p>
+      <h1 class="hero__title">Youth Perspectives<br>on Gender Equality</h1>
+      <p class="hero__sub">An exploration of how young people in Morocco experience, perceive, and navigate gender equality in everyday life.</p>
+      <p class="hero__intro">
+        This student-led study asked young people about the rules they live by, the comments they hear,
+        how safe they feel in their own streets, and how equal they think their country is.
+        <span data-s="n" data-f="int"></span> people answered an anonymous survey in English, French or Arabic.
+        What follows describes <em>their</em> answers: a window onto one group of young people, not a verdict on a whole country.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#findings">Explore the findings <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="#method">How the study was done</a>
+      </div>
+    </div>
+
+    <dl class="hero__stats">
+      <div class="stat">
+        <dt>Respondents</dt>
+        <dd><span class="stat__v" data-s="n" data-f="int"></span></dd>
+        <p class="stat__note">English <span data-s="nEn" data-f="int"></span> · French <span data-s="nFr" data-f="int"></span> · Arabic <span data-s="nAr" data-f="int"></span></p>
+      </div>
+      <div class="stat">
+        <dt>Median rating of gender equality in Morocco</dt>
+        <dd><span class="stat__v" data-s="eqMedian" data-f="int"></span><span class="stat__unit">/10</span></dd>
+        <p class="stat__note">1 = very low equality, 10 = complete equality · n = <span data-s="n" data-f="int"></span></p>
+      </div>
+      <div class="stat">
+        <dt>Reported harassment or inappropriate behaviour because of their gender</dt>
+        <dd><span class="stat__v" data-s="harassAll" data-f="pct0"></span></dd>
+        <p class="stat__note"><span data-s="harassAllN" data-f="int"></span> of <span data-s="n" data-f="int"></span> respondents</p>
+      </div>
+      <div class="stat">
+        <dt>Said they had received proper education on relationships, consent and body autonomy</dt>
+        <dd><span class="stat__v" data-s="consentYes" data-f="pct0"></span></dd>
+        <p class="stat__note"><span data-s="consentYesN" data-f="int"></span> of <span data-s="n" data-f="int"></span> respondents</p>
+      </div>
+    </dl>
+  </div>
+  <p class="hero__foot wrap">Figures describe survey respondents only. The sample was recruited through social media and is not nationally representative.</p>
+</section>
+
+<!-- ============================ ABOUT ============================ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">01</p>
+      <h2>About the study</h2>
+      <p class="lede">An anonymous, multilingual survey distributed through social media, designed and run by a student.</p>
+    </header>
+
+    <div class="cols-2">
+      <div class="prose">
+        <h3>Why this survey</h3>
+        <p>Conversations about gender equality often happen <em>about</em> young people rather than <em>with</em> them.
+        This project started from a simple question: how do young people in Morocco themselves perceive and experience
+        gender equality, in their families, schools and streets?</p>
+        <p>The survey looks at everyday experience rather than opinion alone: the time a respondent has to be home,
+        whether they feel comfortable walking in their neighbourhood, whether they have been judged for their body,
+        whether they have been treated differently from a brother or sister.</p>
+        <!-- Optional: add a personal paragraph here about what motivated you to start this project. -->
+
+        <h3>What it explores</h3>
+        <ul class="tags">
+          <li>Perceived equality</li><li>Harassment</li><li>Curfews</li><li>Walking alone</li>
+          <li>Beauty pressure</li><li>Body judgement</li><li>Sibling treatment</li>
+          <li>Consent education</li><li>Violence against women</li>
+        </ul>
+      </div>
+
+      <div>
+        <dl class="facts">
+          <div><dt>Respondents</dt><dd><span data-s="n" data-f="int"></span></dd></div>
+          <div><dt>Languages</dt><dd>English, French, Arabic</dd></div>
+          <div><dt>Recruitment</dt><dd>Shared on social media; anyone could take part</dd></div>
+          <div><dt>Responses collected</dt><dd>January – August 2026</dd></div>
+          <div><dt>Format</dt><dd>9 closed questions, 5 demographic questions, 2 optional open questions</dd></div>
+          <div><dt>Anonymity</dt><dd>No names collected. Timestamps and any contact details excluded from the published data.</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cancannot">
+      <div class="cc cc--can">
+        <h3>What this study can tell us</h3>
+        <ul>
+          <li>How the young people who answered describe their own experiences.</li>
+          <li>How answers differ between groups <em>within this sample</em>, for example between female and male respondents.</li>
+          <li>Which situations respondents recall when they describe unequal treatment, in their own words.</li>
+        </ul>
+      </div>
+      <div class="cc cc--cannot">
+        <h3>What it cannot tell us</h3>
+        <ul>
+          <li>What all young people in Morocco think or experience. The sample is self-selected and not representative.</li>
+          <li>Why a pattern exists. The survey records associations, not causes.</li>
+          <li>Much about small groups, such as rural respondents or people over 20, who are few in this sample.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PARTICIPANTS ============================ -->
+<section class="section section--alt" id="participants">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">02</p>
+      <h2>Who participated?</h2>
+      <p class="lede">Knowing who answered matters as much as what they said. This sample is young, urban and mostly in private schools.</p>
+    </header>
+
+    <p class="summary-line">
+      Of the <span data-s="n" data-f="int"></span> respondents, <strong><span data-s="pAge1417" data-f="pct0"></span></strong> were aged 14–17,
+      <strong><span data-s="pPrivate" data-f="pct0"></span></strong> were private-school students, and
+      <strong><span data-s="pBigCity" data-f="pct0"></span></strong> lived in a big city.
+      Two regions, Rabat-Salé-Kénitra and Casablanca-Settat, account for <strong><span data-s="pTop2" data-f="pct0"></span></strong> of responses.
+      Findings mostly reflect this group.
+    </p>
+
+    <div class="grid-demo">
+      <figure class="chart-card" data-chart="demo-gender"></figure>
+      <figure class="chart-card" data-chart="demo-age"></figure>
+      <figure class="chart-card" data-chart="demo-location"></figure>
+      <figure class="chart-card" data-chart="demo-occupation"></figure>
+      <figure class="chart-card chart-card--wide" data-chart="demo-region"></figure>
+      <figure class="chart-card" data-chart="demo-lang"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ KEY FINDINGS ============================ -->
+<section class="section" id="findings">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">03</p>
+      <h2>Key findings</h2>
+      <p class="lede">Seven patterns that stand out in the responses, in no particular order. Each describes this sample, with its size, and none implies a cause.</p>
+    </header>
+
+    <ol class="findings">
+      <li class="finding">
+        <h3>Most respondents rated equality in Morocco at the midpoint or below</h3>
+        <p class="finding__stat"><span class="fs"><span class="fs__v"><span data-s="eqLow5" data-f="pct0"></span></span><small>rated equality 5 or lower out of 10</small></span></p>
+        <p>The median rating was <span data-s="eqMedian" data-f="int"></span>. Only <span data-s="eqHighN" data-f="int"></span> respondents rated it 8 or higher, and <span data-s="eq10N" data-f="int"></span> chose 10 (complete equality).</p>
+        <p class="finding__meta">n = <span data-s="n" data-f="int"></span> · <span data-s="eqLow5N" data-f="int"></span> respondents rated 1–5</p>
+        <p class="finding__q">A single rating compresses a complex judgement; respondents may have had different aspects of equality in mind.</p>
+      </li>
+
+      <li class="finding">
+        <h3>Harassment was reported far more often by female respondents</h3>
+        <p class="finding__stat"><span class="fs"><span class="fs__v"><span data-s="harassF" data-f="pct0"></span></span><small>of female respondents</small></span><span class="fs__vs">vs</span><span class="fs"><span class="fs__v"><span data-s="harassM" data-f="pct0"></span></span><small>of male respondents</small></span></p>
+        <p>Asked whether they had experienced harassment or inappropriate behaviour because of their gender (for example unwanted comments, jokes, insults or touching), a majority of female respondents said yes. So did about a third of male respondents.</p>
+        <p class="finding__meta">Female n = <span data-s="nF" data-f="int"></span> (<span data-s="harassFN" data-f="int"></span> yes) · Male n = <span data-s="nM" data-f="int"></span> (<span data-s="harassMN" data-f="int"></span> yes)</p>
+        <p class="finding__q">Self-reported. The question covers a wide range of behaviours, from comments to physical contact.</p>
+      </li>
+
+      <li class="finding">
+        <h3>Half of female respondents feel comfortable walking alone in their neighbourhood</h3>
+        <p class="finding__stat"><span class="fs"><span class="fs__v"><span data-s="walkF" data-f="pct0"></span></span><small>of female respondents</small></span><span class="fs__vs">vs</span><span class="fs"><span class="fs__v"><span data-s="walkM" data-f="pct0"></span></span><small>of male respondents</small></span></p>
+        <p>Share answering “always” or “most of the time”. <span data-s="walkNeverRarelyF" data-f="pct0"></span> of female respondents said “rarely” or “never”.</p>
+        <p class="finding__meta">Female n = <span data-s="nF" data-f="int"></span> · Male n = <span data-s="nM" data-f="int"></span></p>
+        <p class="finding__q">Neighbourhoods differ; the sample is concentrated in two regions and in big cities.</p>
+      </li>
+
+      <li class="finding">
+        <h3>Curfews came earlier for female respondents</h3>
+        <p class="finding__stat"><span class="fs"><span class="fs__v"><span data-s="cur8F" data-f="pct0"></span></span><small>of female respondents must be home before 8 PM</small></span><span class="fs__vs">vs</span><span class="fs"><span class="fs__v"><span data-s="cur8M" data-f="pct0"></span></span><small>of male respondents</small></span></p>
+        <p>At the other end, <span data-s="curMidM" data-f="pct0"></span> of male respondents could stay out after midnight, compared with <span data-s="curMidF" data-f="pct0"></span> of female respondents.</p>
+        <p class="finding__meta">Female n = <span data-s="nF" data-f="int"></span> · Male n = <span data-s="nM" data-f="int"></span></p>
+        <p class="finding__q">Most respondents are 14–17, an age at which curfews are common for everyone. The question offered time ranges only, with no “no curfew” option.</p>
+      </li>
+
+      <li class="finding">
+        <h3>Two in three did not describe their education on consent as adequate</h3>
+        <p class="finding__stat"><span class="fs"><span class="fs__v"><span data-s="consentNot" data-f="pct0"></span></span><small>answered “barely” or “no”</small></span></p>
+        <p>Asked whether they had ever received proper education about relationships, consent and body autonomy, <span data-s="consentYes" data-f="pct0"></span> said yes, <span data-s="consentBarely" data-f="pct0"></span> “barely”, and <span data-s="consentNo" data-f="pct0"></span> no.</p>
+        <p class="finding__meta">n = <span data-s="n" data-f="int"></span></p>
+        <p class="finding__q">“Proper” is subjective: the answer reflects how respondents judge the education they received.</p>
+      </li>
+
+      <li class="finding">
+        <h3>Three in four know a woman who experienced physical assault</h3>
+        <p class="finding__stat"><span class="fs"><span class="fs__v"><span data-s="knows" data-f="pct0"></span></span><small>answered yes</small></span></p>
+        <p>The question gave inappropriate touching and violence as examples. <span data-s="knowsF" data-f="pct0"></span> of female and <span data-s="knowsM" data-f="pct0"></span> of male respondents said yes.</p>
+        <p class="finding__meta">n = <span data-s="n" data-f="int"></span> · <span data-s="knowsN" data-f="int"></span> yes</p>
+        <p class="finding__q">Several respondents may know the same person, so this cannot be read as a count of women affected.</p>
+      </li>
+
+      <li class="finding">
+        <h3>Being judged for one’s body was common for both female and male respondents</h3>
+        <p class="finding__stat"><span class="fs"><span class="fs__v"><span data-s="bodyF" data-f="pct0"></span></span><small>of female respondents</small></span><span class="fs__vs">vs</span><span class="fs"><span class="fs__v"><span data-s="bodyM" data-f="pct0"></span></span><small>of male respondents</small></span></p>
+        <p>Here the gap between genders was small. Pressure around beauty standards differed more: <span data-s="beautyLotF" data-f="pct0"></span> of female and <span data-s="beautyLotM" data-f="pct0"></span> of male respondents felt “a lot” of it.</p>
+        <p class="finding__meta">Body judgement: English & French versions only, n = <span data-s="nBody" data-f="int"></span> (female <span data-s="nBodyF" data-f="int"></span>, male <span data-s="nBodyM" data-f="int"></span>) · Beauty pressure: n = <span data-s="n" data-f="int"></span></p>
+        <p class="finding__q">The Arabic version of the body question was worded differently (see Methodology), so its <span data-s="nAr" data-f="int"></span> answers are excluded from this figure.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ EQUALITY ============================ -->
+<section class="section section--alt" id="equality">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">04</p>
+      <h2>How equal is Morocco?</h2>
+      <p class="lede">“On a scale from 1 to 10, how would you rate gender equality in Morocco?” Ratings clustered between 2 and 7, with few respondents at either extreme.</p>
+    </header>
+
+    <figure class="chart-card chart-card--feature" data-chart="eq-hist"></figure>
+
+    <div class="block">
+      <h3 class="block__title">How ratings vary within the sample</h3>
+      <p class="block__text">Each row shows the distribution of ratings for one group, as a share of that group. Female respondents gave lower ratings than male respondents (median <span data-s="eqMedF" data-f="int"></span> vs <span data-s="eqMedM" data-f="int"></span>). Respondents who reported harassment also rated equality lower than those who did not (median <span data-s="eqMedHY" data-f="int"></span> vs <span data-s="eqMedHN" data-f="int"></span>). These two patterns overlap, because most respondents who reported harassment were female.</p>
+      <figure class="chart-card" data-chart="eq-groups"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ EXPERIENCES ============================ -->
+<section class="section" id="experiences">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">05</p>
+      <h2>Experiences &amp; social pressures</h2>
+      <p class="lede">Harassment, beauty standards and judgement of the body. Use the selector on each chart to compare groups.</p>
+    </header>
+
+    <div class="block">
+      <h3 class="block__title">Harassment or inappropriate behaviour because of gender</h3>
+      <p class="block__text">“Have you ever experienced harassment or inappropriate behaviour because of your gender? (Examples: unwanted comments, jokes, insults, touching, or other behaviours that made you uncomfortable)”</p>
+      <figure class="chart-card" data-chart="cmp-harassment"></figure>
+    </div>
+
+    <div class="cols-2 cols-2--charts">
+      <div class="block">
+        <h3 class="block__title">Pressure around beauty standards</h3>
+        <p class="block__text">“How much pressure do you feel regarding beauty standards?”</p>
+        <figure class="chart-card" data-chart="cmp-beauty"></figure>
+      </div>
+      <div class="block">
+        <h3 class="block__title">Judged for one’s body</h3>
+        <p class="block__text">“Have you ever been judged for your body?” English and French versions only.</p>
+        <figure class="chart-card" data-chart="cmp-body"></figure>
+      </div>
+    </div>
+
+    <aside class="callout">
+      <p class="callout__k">In their words</p>
+      <p>Of the <span data-s="bodyTextN" data-f="int"></span> respondents who described what made them feel judged, the most common subject was weight, and it went both ways: <span data-s="bodyThinN" data-f="int"></span> described being called too thin and <span data-s="bodyHeavyN" data-f="int"></span> too heavy. <a href="#voices">Read their responses →</a></p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============================ SAFETY ============================ -->
+<section class="section section--alt" id="safety">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">06</p>
+      <h2>Safety &amp; mobility</h2>
+      <p class="lede">Whether respondents feel at ease in their own neighbourhood, and how close violence against women is to their lives.</p>
+    </header>
+
+    <div class="block">
+      <h3 class="block__title">Comfort walking alone in the neighbourhood</h3>
+      <p class="block__text">“Do you feel comfortable walking alone in your neighbourhood?”</p>
+      <figure class="chart-card" data-chart="cmp-walk"></figure>
+    </div>
+
+    <div class="block">
+      <h3 class="block__title">Comfort walking alone, by experience of harassment</h3>
+      <p class="block__text">Respondents who reported harassment felt comfortable walking alone less often than those who did not.
+      However, female respondents are both more likely to report harassment and less likely to feel comfortable,
+      so part of this gap reflects gender. Switching to <em>female respondents only</em> keeps the comparison within one group.
+      The “no harassment” group then becomes small. This is an association and does not show that one causes the other.</p>
+      <figure class="chart-card" data-chart="walk-by-harass"></figure>
+    </div>
+
+    <div class="block">
+      <h3 class="block__title">Knowing a woman who experienced physical assault</h3>
+      <p class="block__text">“Do you know a woman who was a victim of physical assault? (inappropriate touching, violence, etc.)”</p>
+      <figure class="chart-card" data-chart="cmp-knows"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ GENDER ROLES ============================ -->
+<section class="section" id="roles">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">07</p>
+      <h2>Rules at home &amp; gender roles</h2>
+      <p class="lede">Two closed questions touch on everyday rules at home: curfews and treatment compared with a sibling of the opposite gender. The open responses add detail on household roles.</p>
+    </header>
+
+    <div class="block">
+      <h3 class="block__title">Curfew</h3>
+      <p class="block__text">“Do you have a curfew when going out?” Respondents chose a time range. Every respondent selected a time, and the question did not include a “no curfew” option.</p>
+      <figure class="chart-card" data-chart="cmp-curfew"></figure>
+    </div>
+
+    <div class="block">
+      <h3 class="block__title">Treated differently from a sibling of the opposite gender</h3>
+      <p class="block__text">“If you have a sibling of the opposite gender, do you feel you are treated differently at times?” Only respondents with such a sibling are shown (n = <span data-s="sibN" data-f="int"></span>; <span data-s="sibNA" data-f="int"></span> answered “not applicable”). <span data-s="sibYes" data-f="pct0"></span> said yes. Female respondents said yes more often (<span data-s="sibF" data-f="pct0"></span> vs <span data-s="sibM" data-f="pct0"></span>), but with these group sizes the difference could plausibly be due to chance (see Methodology).</p>
+      <figure class="chart-card" data-chart="cmp-sibling"></figure>
+    </div>
+
+    <aside class="callout">
+      <p class="callout__k">In their words</p>
+      <p>When asked to describe a moment of being treated differently, <span data-s="thFamily" data-f="int"></span> respondents wrote about family rules or treatment compared with brothers and male relatives, <span data-s="thMobility" data-f="int"></span> about permission to go out, and <span data-s="thHousehold" data-f="int"></span> about cooking, cleaning or household work, out of <span data-s="momentN" data-f="int"></span> written responses. <a href="#voices">Read their responses →</a></p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============================ CONSENT ============================ -->
+<section class="section section--alt" id="consent">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">08</p>
+      <h2>Consent &amp; body autonomy</h2>
+      <p class="lede">“Have you ever received proper education regarding relationships, consent, and body autonomy?” The answers were split almost evenly three ways.</p>
+    </header>
+
+    <div class="block">
+      <figure class="chart-card" data-chart="cmp-consent"></figure>
+    </div>
+
+    <div class="block">
+      <h3 class="block__title">Is it associated with other answers?</h3>
+      <p class="block__text">Grouping respondents by the education they reported shows little difference in how they rated equality or in how often they reported harassment. Comfort walking alone does differ: respondents who said they had received proper education were more often comfortable walking alone. That group also includes a higher share of male respondents, who were more comfortable walking alone overall, so gender may account for part of this gap. These are descriptive comparisons. They do not show that education affects these outcomes, and they do not rule it out.</p>
+      <div class="table-wrap"><table class="table" id="consent-assoc"></table></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ EXPLORE ============================ -->
+<section class="section" id="explore">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">09</p>
+      <h2>Explore the data</h2>
+      <p class="lede">Filter the responses by gender and age group. Every result updates, and the faint line under each bar shows all respondents for comparison.</p>
+    </header>
+
+    <div class="explorer">
+      <div class="filters" role="group" aria-label="Filters">
+        <label>Gender<select data-filter="gender"></select></label>
+        <label>Age<select data-filter="age"></select></label>
+        <button class="btn btn--ghost btn--sm" id="reset-filters" type="button">Reset</button>
+      </div>
+
+      <div class="ex-status" aria-live="polite">
+        <p class="ex-n"><span class="ex-n__v" id="ex-n">–</span> <span class="ex-n__l">respondents</span></p>
+        <p class="ex-warn" id="ex-warn" hidden></p>
+      </div>
+
+      <div class="ex-grid" id="ex-grid"></div>
+      <p class="fine">To protect anonymity, region, type of place and occupation are shown only as overall totals, and ages above 17 are combined. Results for selections of fewer than 5 respondents are not shown.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ VOICES ============================ -->
+<section class="section section--voices" id="voices">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">10</p>
+      <h2>Voices</h2>
+      <p class="lede lede--serif">Numbers can describe a pattern. They cannot explain what it felt like.</p>
+    </header>
+
+    <p class="content-note"><strong>Content note:</strong> some responses describe harassment, body shaming and pressure around food.</p>
+
+    <div class="block">
+      <h3 class="block__title">“What is one moment when you felt you were treated differently because of your gender?”</h3>
+      <p class="block__text"><span data-s="momentN" data-f="int"></span> respondents answered this optional question (<span data-s="momentF" data-f="int"></span> female, <span data-s="momentM" data-f="int"></span> male). Themes were identified by reading every response; one response can touch on several themes.</p>
+      <figure class="chart-card" data-chart="themes-moment"></figure>
+      <div class="chips" id="chips-moment" role="group" aria-label="Filter excerpts by theme"></div>
+      <div class="quotes" id="quotes-moment"></div>
+    </div>
+
+    <div class="block">
+      <h3 class="block__title">“What kinds of comments, attitudes, or behaviours made you feel judged for your body, and what impact did they have on you?”</h3>
+      <p class="block__text"><span data-s="bodyTextN" data-f="int"></span> respondents answered this optional question. Five described restricting food or disordered eating; those responses are counted but not quoted.</p>
+      <figure class="chart-card" data-chart="themes-body"></figure>
+      <div class="quotes" id="quotes-body"></div>
+    </div>
+
+    <p class="fine">All excerpts are anonymous survey responses, quoted as written; “…” marks omitted text. Excerpts were shortened to remove details that could identify a respondent. Translations from French and Arabic were prepared for this website and are labelled as such.</p>
+  </div>
+</section>
+
+<!-- ============================ METHODOLOGY ============================ -->
+<section class="section section--alt" id="method">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num">11</p>
+      <h2>Methodology &amp; limitations</h2>
+      <p class="lede">How the data was collected, combined and analysed, and where its limits lie.</p>
+    </header>
+
+    <div class="method">
+      <article>
+        <h3>Sample</h3>
+        <p><span data-s="n" data-f="int"></span> responses: <span data-s="nEn" data-f="int"></span> to the English version, <span data-s="nFr" data-f="int"></span> to the French version and <span data-s="nAr" data-f="int"></span> to the Arabic version. Each response was submitted once through one form, so the three versions were combined without overlap. No identical duplicate submissions were found.</p>
+      </article>
+      <article>
+        <h3>Recruitment</h3>
+        <p>The survey was shared on social media between January and August 2026. Anyone who saw it could respond. This is a <em>convenience sample</em>: the people who answered chose to, and could only be reached through the social-media channels where the survey was shared.</p>
+      </article>
+      <article>
+        <h3>Languages</h3>
+        <p>Equivalent versions in English, French and Arabic. Answers were mapped to a common set of categories (for example <em>Oui</em> and <span lang="ar" dir="rtl">نعم</span> → Yes). Where translations differed in meaning, this is noted below.</p>
+      </article>
+      <article>
+        <h3>Survey design</h3>
+        <p>Five demographic questions (gender, age group, region, type of place, education or occupation), nine closed questions on experiences and perceptions, and two optional open questions on body judgement and on a moment of being treated differently because of gender.</p>
+      </article>
+      <article>
+        <h3>Anonymity</h3>
+        <p>The survey did not ask for names. Any contact details respondents offered for a follow-up interview were kept out of the analysis and do not appear anywhere on this website. Submission timestamps were removed. The public data file contains only closed-question answers, in shuffled order. Each row carries only gender and a broad age group; region, type of place, occupation and survey language appear only as totals. Written answers are not published, except for the short, anonymised excerpts shown above.</p>
+      </article>
+      <article>
+        <h3>Analysis</h3>
+        <p>The analysis is mainly descriptive: counts and percentages, always with the number of respondents they are based on. Hovering over a bar shows a 95% confidence interval (Wilson method), which indicates how much a percentage could move with a different sample of the same size. Groups with fewer than 5 respondents are not shown separately in comparisons.</p>
+      </article>
+    </div>
+
+    <div class="block">
+      <h3 class="block__title">Differences between language versions</h3>
+      <p class="block__text">Most questions translate directly. These differences were found while combining the three versions:</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Question</th><th scope="col">Difference</th><th scope="col">How it was handled</th></tr></thead>
+          <tbody>
+            <tr><td>Judged for one’s body</td><td>The Arabic version asks <span lang="ar" dir="rtl">«هل سبق لك أن حكمت على جسدك؟»</span>, which means “Have you ever judged <em>your own</em> body?”, not “Have you ever been judged for your body?”.</td><td>Arabic answers (n = <span data-s="nAr" data-f="int"></span>) excluded from this question.</td></tr>
+            <tr><td>Type of place</td><td>English offers “Town / small city”; French and Arabic offer “medium or small city”.</td><td>Combined as “Town / small city”.</td></tr>
+            <tr><td>Consent education</td><td>Arabic asks about <em>sufficient</em> education (<span lang="ar" dir="rtl">تعليمًا كافيًا</span>); English asks about <em>proper</em> education. The middle option is “Barely” / “Très peu” / “limited” (<span lang="ar" dir="rtl">بشكل محدود</span>).</td><td>Treated as equivalent.</td></tr>
+            <tr><td>Knowing a woman who was assaulted</td><td>Arabic adds “personally” (<span lang="ar" dir="rtl">شخصيًا</span>).</td><td>Treated as equivalent.</td></tr>
+            <tr><td>Walking alone</td><td>Arabic “often” (<span lang="ar" dir="rtl">غالبًا</span>) vs “most of the time”.</td><td>Treated as equivalent.</td></tr>
+            <tr><td>Age group</td><td>The bands 18–20 and 20–25 overlap at age 20. The French version also offered “Autre” (other), chosen by 3 respondents.</td><td>Kept as answered.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3 class="block__title">Statistical tests</h3>
+      <p class="block__text">A small number of comparisons between female and male respondents were chosen in advance, because gender is central to the research question. They were not selected after searching for significant results. A p-value estimates how likely a difference at least this large would be if there were no real difference between the groups. Because several tests were run, p-values were adjusted (Holm method). Given the sampling method, these tests describe the strength of differences <em>within this sample</em> and are not claims about the wider population.</p>
+      <div class="table-wrap"><table class="table" id="tests-table"></table></div>
+    </div>
+
+    <div class="block">
+      <h3 class="block__title">Limitations</h3>
+      <ul class="limits">
+        <li><strong>Convenience sampling.</strong> Respondents were not randomly selected. The results describe the people who answered.</li>
+        <li><strong>Social-media recruitment.</strong> Only people reached through the networks where the survey was shared could respond. People with a particular interest in the topic may have been more likely to answer.</li>
+        <li><strong>Demographic imbalance.</strong> Two thirds of respondents are female, most are 14–17, private-school students and big-city residents, and two regions dominate.</li>
+        <li><strong>Small subgroups.</strong> Rural respondents (<span data-s="nRural" data-f="int"></span>), employed respondents (<span data-s="nEmployed" data-f="int"></span>) and several regions have very few respondents. Their results cannot be interpreted.</li>
+        <li><strong>Self-reported experiences.</strong> Answers depend on how each respondent understood terms such as “harassment”, “proper education” or “curfew”.</li>
+        <li><strong>No causal conclusions.</strong> The survey was taken at one point in time and cannot show why one answer goes with another.</li>
+        <li><strong>No generalisation to all Moroccan youth.</strong> Percentages here should not be quoted as national figures.</li>
+      </ul>
+    </div>
+
+    <div class="block credits">
+      <h3 class="block__title">About this project</h3>
+      <p>This is an independent, student-led research project. The student designed the research question and the survey, distributed it and collected the responses, and is responsible for the project. AI tools were used as technical and design aids to build this website. Every figure on this page is calculated directly from the anonymised survey responses when the page loads.</p>
+      <!-- Add your name here if you want it shown, e.g. <p>Research by Your Name.</p> -->
+      <p><a class="btn btn--ghost btn--sm" href="data/survey-data.json" download>Download the anonymised data (JSON)</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p class="footer__title">Youth Perspectives on Gender Equality</p>
+    <p>An independent youth survey · 2026 · Findings describe survey respondents, not all young people in Morocco.</p>
+    <a href="#home">Back to top ↑</a>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<script src="data/survey-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
